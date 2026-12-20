@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380">
+<defs>
+<linearGradient id="sky" x2=".1" y2="1"><stop stop-color="#85c9cf"/><stop offset=".62" stop-color="#ffe7b4"/><stop offset="1" stop-color="#ffb888"/></linearGradient>
+<linearGradient id="sea" x2=".13" y2="1"><stop stop-color="#72baba"/><stop offset="1" stop-color="#126765"/></linearGradient>
+<filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".64" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#sky)" d="M0 0H600V380H0Z"/>
+<circle cx="392" cy="147" r="58" fill="#fff7d5"/>
+<path fill="#fffcde" opacity=".7" d="M0 102Q21 89 55 92Q100 58 137 96Q159 88 189 107H0M456 71Q483 59 505 65Q526 47 557 60Q579 41 600 55V73Z"/>
+<path fill="#79aca9" d="M0 151Q82 111 137 156L220 188L315 206H0ZM466 193L522 169L600 156V205H413Z"/>
+<path fill="#3f8884" d="M0 156L76 149L170 188L238 188L277 211H0M600 173L548 183L515 201L470 207H600Z"/>
+<path fill="url(#sea)" d="M0 203H600V380H0Z"/>
+<path stroke="#ffe4ad" stroke-linecap="round" stroke-width="4" d="M363 205h60m-74 6h99m-73 6h30m-42 6h20m14 1h26m-45 8h35m-60 6h32m-20 10h44m-18 6h43m-66 9h21m-1 7h21m-73 12h48m-39 9h19m24 11h30"/>
+<path fill="none" stroke="#c4e2d6" stroke-width="2" d="M136 228h93m-45 16h69m31-22h42m145 1h85m-322 36h68m146-9h57m-252 35h45m-56 11h38m30 22h63m45 1h41"/>
+<path fill="#ffe0a5" d="M0 259Q242 245 211 278T286 316Q377 305 431 349L500 380H0Z"/>
+<path fill="none" stroke="#ebfff0" stroke-width="6" d="M121 259Q242 245 211 278T286 316Q377 305 431 349"/>
+<path fill="#397669" d="M0 197L50 167L96 169L176 215L204 239L113 266L0 320Z"/>
+<path fill="#115451" d="M0 211L70 202L98 232L151 245L163 260L97 272L0 332Z"/>
+<path fill="#fff6d6" d="M53 177L64 86H86L98 185Z"/><path fill="#ff7953" d="M60 114H89L91 135H58Z"/><path fill="#1b5654" d="M60 68H90V89H60ZM55 86H95V92H55ZM75 51L97 68H53Z"/><path fill="#ffcc74" d="M65 72H85V84H65Z"/>
+<g stroke="#153f43" stroke-width="3" fill="none" stroke-linecap="round"><path d="M234 88q8-4 17 4q3-10 15-11M281 60q5-3 11 2q6-8 12-7M282 116q8-4 13 3q2-9 12-10"/></g>
+<path fill="#23645b" d="M600 255L569 273L526 279L480 322L409 349L344 380H600ZM0 300L45 280L106 314L173 343L239 380H0Z"/>
+<path fill="#123f3f" d="M0 380V302L42 344L33 304L72 354L103 332L138 370L156 356L220 380ZM600 380V277L555 332L563 293L507 341L503 323L468 358L451 354L391 380Z"/>
+<path filter="url(#paper)" opacity=".14" d="M0 0H600V380H0Z"/>
+</svg>
