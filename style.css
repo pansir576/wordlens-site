@@ -8,6 +8,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0}
 :focus-visible{outline:3px solid #cc672d;outline-offset:3px}
 h1,h2,h3,p{margin:0}
 .wrap{width:min(1140px,88%);margin-inline:auto}
+.order-privacy{max-width:740px;padding:0 0 64px}
+.order-privacy h1{font-size:clamp(32px,5.35vw,60px)}
+.order-privacy section{margin-top:28px}
+.order-privacy p{margin-top:8px;color:var(--mute)}
+.order-privacy a{text-decoration:underline;text-underline-offset:.2em}
 header,footer,.brand,nav,.eyebrow,.cta,.status,.meta,.running,.switch{display:flex;align-items:center}
 header,footer,.status,.meta{justify-content:space-between}
 header{height:90px}
